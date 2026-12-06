@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **17** | 5 | 10 | 2 | `2026-12-06` |
+| **18** | 5 | 11 | 2 | `2026-12-06` |
 
 ---
 
@@ -33,11 +33,12 @@
 | 0015 | [Two Sum](./DSA/Arrays-II/two-sum) | [JAVA](./DSA/Arrays-II/two-sum/solution.java) | 🟢 Easy | `Arrays-II` | `2026-09-01` |
 | 0016 | [Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | 🟢 Easy | `General` | `2026-08-04` |
 
-### Design (1)
+### Design (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Practice (Attributes and Methods)](./Design/Introduction-to-Oops/practice-attributes-and-methods) | [JAVA](./Design/Introduction-to-Oops/practice-attributes-and-methods/solution.java) | ⚪ Unspecified | `Introduction-to-Oops` | `2026-12-06` |
+| 0002 | [Practice (Classes and Objects)](./Design/Introduction-to-Oops/practice-classes-and-objects) | [JAVA](./Design/Introduction-to-Oops/practice-classes-and-objects/solution.java) | ⚪ Unspecified | `Introduction-to-Oops` | `2026-12-06` |
 
 ---
 
