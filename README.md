@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **20** | 5 | 13 | 2 | `2026-12-06` |
+| **21** | 5 | 14 | 2 | `2026-12-11` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (16)
+### DSA (17)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -23,15 +23,16 @@
 | 0005 | [Find Nth root of a number](./DSA/Binary-Search/find-nth-root-of-a-number) | [JAVA](./DSA/Binary-Search/find-nth-root-of-a-number/solution.java) | 🟡 Medium | `Binary-Search` | `2026-08-05` |
 | 0006 | [Find out how many times the array is rotated](./DSA/Arrays/find-out-how-many-times-the-array-is-rotated) | [JAVA](./DSA/Arrays/find-out-how-many-times-the-array-is-rotated/solution.java) | 🟢 Easy | `Arrays` | `2026-08-05` |
 | 0007 | [Find Peak Element - II](./DSA/General/find-peak-element-ii) | [JAVA](./DSA/General/find-peak-element-ii/solution.java) | 🟡 Medium | `General` | `2026-08-10` |
-| 0008 | [Kadane's Algorithm](./DSA/Sorting-%26-Arrays-I/kadanes-algorithm) | [JAVA](./DSA/Sorting-%26-Arrays-I/kadanes-algorithm/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-09-01` |
-| 0009 | [Longest Consecutive Sequence in an Array](./DSA/Sorting-%26-Arrays-I/longest-consecutive-sequence-in-an-array) | [JAVA](./DSA/Sorting-%26-Arrays-I/longest-consecutive-sequence-in-an-array/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-09-01` |
-| 0010 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [JAVA](./DSA/Arrays/majority-element-i/solution.java) | 🟡 Medium | `Arrays` | `2026-12-05` |
-| 0011 | [Majority Element-II](./DSA/Array-III/majority-element-ii) | [JAVA](./DSA/Array-III/majority-element-ii/solution.java) | 🔴 Hard | `Array-III` | `2026-09-01` |
-| 0012 | [Merge Sorting](./DSA/Sorting-%26-Arrays-I/merge-sorting) | [JAVA](./DSA/Sorting-%26-Arrays-I/merge-sorting/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-08-31` |
-| 0013 | [Print the matrix in spiral manner](./DSA/Sorting-%26-Arrays-I/print-the-matrix-in-spiral-manner) | [JAVA](./DSA/Sorting-%26-Arrays-I/print-the-matrix-in-spiral-manner/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-09-01` |
-| 0014 | [Rotate matrix by 90 degrees](./DSA/Arrays-II/rotate-matrix-by-90-degrees) | [JAVA](./DSA/Arrays-II/rotate-matrix-by-90-degrees/solution.java) | 🟡 Medium | `Arrays-II` | `2026-09-01` |
-| 0015 | [Two Sum](./DSA/Arrays-II/two-sum) | [JAVA](./DSA/Arrays-II/two-sum/solution.java) | 🟢 Easy | `Arrays-II` | `2026-09-01` |
-| 0016 | [Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | 🟢 Easy | `General` | `2026-08-04` |
+| 0008 | [Kadane's Algorithm](./DSA/Arrays/kadane's-algorithm) | [JAVA](./DSA/Arrays/kadane's-algorithm/solution.java) | 🟡 Medium | `Arrays` | `2026-12-11` |
+| 0009 | [Kadane's Algorithm](./DSA/Sorting-%26-Arrays-I/kadanes-algorithm) | [JAVA](./DSA/Sorting-%26-Arrays-I/kadanes-algorithm/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-09-01` |
+| 0010 | [Longest Consecutive Sequence in an Array](./DSA/Sorting-%26-Arrays-I/longest-consecutive-sequence-in-an-array) | [JAVA](./DSA/Sorting-%26-Arrays-I/longest-consecutive-sequence-in-an-array/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-09-01` |
+| 0011 | [Majority Element-I](./DSA/Arrays/majority-element-i) | [JAVA](./DSA/Arrays/majority-element-i/solution.java) | 🟡 Medium | `Arrays` | `2026-12-05` |
+| 0012 | [Majority Element-II](./DSA/Array-III/majority-element-ii) | [JAVA](./DSA/Array-III/majority-element-ii/solution.java) | 🔴 Hard | `Array-III` | `2026-09-01` |
+| 0013 | [Merge Sorting](./DSA/Sorting-%26-Arrays-I/merge-sorting) | [JAVA](./DSA/Sorting-%26-Arrays-I/merge-sorting/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-08-31` |
+| 0014 | [Print the matrix in spiral manner](./DSA/Sorting-%26-Arrays-I/print-the-matrix-in-spiral-manner) | [JAVA](./DSA/Sorting-%26-Arrays-I/print-the-matrix-in-spiral-manner/solution.java) | 🟡 Medium | `Sorting-&-Arrays-I` | `2026-09-01` |
+| 0015 | [Rotate matrix by 90 degrees](./DSA/Arrays-II/rotate-matrix-by-90-degrees) | [JAVA](./DSA/Arrays-II/rotate-matrix-by-90-degrees/solution.java) | 🟡 Medium | `Arrays-II` | `2026-09-01` |
+| 0016 | [Two Sum](./DSA/Arrays-II/two-sum) | [JAVA](./DSA/Arrays-II/two-sum/solution.java) | 🟢 Easy | `Arrays-II` | `2026-09-01` |
+| 0017 | [Upper Bound](./DSA/General/upper-bound) | [JAVA](./DSA/General/upper-bound/solution.java) | 🟢 Easy | `General` | `2026-08-04` |
 
 ### Design (4)
 
